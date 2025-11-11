@@ -1,0 +1,363 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#cabecera{
+    background-color: #EEEEEE;
+    padding: 10px; /*margen-interno*/
+    color: #5399d6;
+}
+
+#menu{
+    background-color: #2d6ba1;
+    padding: 10px;
+    margin-bottom: 5px; /*margen abajo*/
+}
+
+a.item_menu{
+    color: white; /*color de texto*/
+    text-decoration: none; /*quitar subrayado*/
+    padding-top: 10px; /*arriba*/
+    padding-bottom: 10px; /*abajo*/
+    padding-left: 5px; /*izquierd*/
+    padding-right: 5px; /*derecha*/
+}
+
+a.item_menu:hover{
+    background-color: #8cc1f0;
+}
+
+#parrafo1{
+    color: brown;
+    font-weight: bold;
+    text-align: right;
+}
+
+#parrafo2{
+    color: green;
+    font-weight: light;
+    text-align: center;
+}
+
+#parrafo3{
+    color: blue;
+    text-transform: uppercase;
+    text-align: justify;
+}
+
+.ClaseParrafos{
+    background-color: burlywood;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 20px;
+}
+
+#div1{
+    background-color: burlywood;
+    margin: 20px;
+}
+
+#div2{
+    background-color: burlywood;
+    margin-left: 20px;
+}
+
+#div3{
+    background-color: burlywood;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#div4{
+    background-color: burlywood;
+    margin: 40px;
+    padding: 20px;
+}
+
+#div5{
+    background-color: burlywood;
+    margin: 40px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+#ima1{
+    border: 5px solid red;
+    width: 30%; 
+}
+
+#ima2{
+    width: 30%; 
+    border-radius: 5%;
+    border: 2px solid gray;
+}
+
+#ima3{
+    opacity: 0.5;
+    width: 32%; 
+    
+}
+
+#ima3:hover{
+    opacity: 1;
+    width: 32%; 
+    
+}
+
+#fondo_color{
+    background-color: rgb(172, 241, 246);
+    height: 1500px;
+    width: 100%;
+    z-index: -1;
+    position: absolute;
+}
+
+#fondo_imagen{
+    background-image: url("https://marketplace.canva.com/MADGDC4ks8E/1/thumbnail_large/canva-banff-landscapes-MADGDC4ks8E.jpg");
+    height: 1000px;
+    width: 100%;
+    opacity: 0.3;
+    z-index: -1;
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#fondo_fijo{
+    background-image: url(https://marketplace.canva.com/MADGDC4ks8E/1/thumbnail_large/canva-banff-landscapes-MADGDC4ks8E.jpg);
+    height: 1000px;
+    width: 100%;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.3;
+    background-attachment: fixed;
+    z-index: -1;
+    position: absolute;
+}
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px  rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.dropdown-content a{
+    display: block;
+    color: #333;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown-content a:hover{
+    background-color: #337AB7;
+    color: white;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.dropdown:hover .dropbtn{
+    background-color: #2980b9;
+}
+
+.contenedor{
+    display: flex;
+}
+
+.div_izquierda{
+    width: 50%;
+    height: 400px;
+    background-color: greenyellow;
+    margin-right: 10px;
+}
+
+.div_derecha{
+    width: 50%;
+    background-color: aqua;
+    margin-right: 10px;
+}
+
+#deg1{
+    height: 200px;
+    background-image: linear-gradient(blue, skyblue);
+}
+
+#deg2{
+    height: 200px;
+    background-image: linear-gradient(blue, white, green);
+}
+
+#deg3{
+    height: 200px;
+    background-image: linear-gradient(to right, green, yellow, red);
+}
+
+@font-face {
+    font-family: 'Instagram';
+    src: url('Instagram.ttf') format('truetype');
+    font-size: normal;
+    font-weight: normal;
+}
+
+#deg4{
+    font-family: Instagram;
+    font-size: 80px;
+    text-align: center;
+    color: white;
+    height: 400px;
+    background-image: linear-gradient(to right, #523FCF, #AF289D, #E8223C, #F6BA50);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#transicion{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: width 1s;
+}
+
+#transicion:hover{
+    width: 200px;
+}
+
+#animacion{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation-name: ejemplo1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ejemplo1{
+    from{background-color: blue;}
+    to{background-color: red;}
+}
+
+#animacion2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    animation-name: ejemplo2;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    position: relative;
+}
+
+@keyframes ejemplo2{
+    0%{left:0px; top: 0px;}
+    25%{left:200px; top: 0px;}
+    50%{left:200px; top: 200px;}
+    75%{left:0px; top: 200px;}
+    100%{left:0px; top: 0px;}
+}
+
+#formulario {
+    width: 600px; 
+    padding: 20px;
+}
+
+
+#formulario table {
+    border-collapse: collapse; 
+    width: 100%;
+}
+
+
+.etiqueta-form {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    padding-right: 10px;
+    vertical-align: top; 
+}
+
+
+.campo-texto {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold; 
+    color: blue; 
+    
+    
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box; 
+    margin-top: 5px;
+    margin-bottom: 5px; 
+    
+  
+    border: 1px solid #ccc; 
+}
+
+
+.boton-form {
+    padding: 5px; 
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    margin-right: 10px; /
+}
+
+
+.boton-enviar {
+    background-color: green;
+}
+
+
+.boton-borrar {
+    background-color: red;
+}
+
+[cite_start]
+.boton-enviar:hover {
+    background-color: lightgreen; 
+}
+
+.boton-borrar:hover {
+    background-color: lightcoral; 
+}
+
+
+.celda-botones {
+    text-align: left; 
+    padding-top: 10px;
+}
+
+
+th {
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.tabla-col:first-child {
+    margin-right: 100px;
+}
+
+#footer{
+    background-color: #337ab7;
+    color: white;
+    padding: 10px;
+    box-shadow: 10px 5px 5px gray;
+    font-size: small;
+}
